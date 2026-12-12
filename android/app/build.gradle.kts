@@ -5,8 +5,8 @@ plugins {
 
 android {
     namespace = "br.com.williamfranco.f_compass"
-    compileSdk = 36
-    ndkVersion = "30.0.16248370"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_25
@@ -16,7 +16,7 @@ android {
     defaultConfig {
         applicationId = "br.com.williamfranco.f_compass"
         minSdk = 29
-        targetSdk = 36
+        targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
